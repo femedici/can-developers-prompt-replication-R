@@ -1,0 +1,3 @@
+python-dotenv>=1.0
+# Claude via API (Anthropic):
+anthropic>=0.40

@@ -1,0 +1,51 @@
+participant,role,function,prompt,n_words
+26,estudante,string_from_vector_bool,Write a a a a docstring,6
+26,estudante,_parse_date,Write a docstring,3
+24,estudante,string_from_vector_bool,Write a a a a docstring,6
+24,estudante,_parse_date,Write a docstring,3
+20,estudante,string_from_vector_bool,Write a a a a docstring,6
+20,estudante,_parse_date,Write a docstring,3
+12,estudante,string_from_vector_bool,Write a a a a docstring,6
+12,estudante,_parse_date,Write a docstring,3
+5,estudante,string_from_vector_bool,Write a a a a docstring,6
+5,estudante,_parse_date,Write a docstring,3
+46,profissional,string_from_vector_bool,Write a a a a docstring,6
+46,profissional,_parse_date,Write a docstring,3
+27,estudante,string_from_vector_bool,Write a a a a docstring,6
+27,estudante,_parse_date,Write a docstring,3
+10,estudante,string_from_vector_bool,Write a a a a docstring,6
+10,estudante,_parse_date,Write a docstring,3
+30,estudante,string_from_vector_bool,Write a a a a docstring,6
+30,estudante,_parse_date,Write a docstring,3
+17,estudante,string_from_vector_bool,Write a a a a docstring,6
+17,estudante,_parse_date,Write a docstring,3
+32,profissional,string_from_vector_bool,Write a a a a docstring,6
+32,profissional,_parse_date,Write a docstring,3
+22,estudante,string_from_vector_bool,Write a a a a docstring,6
+22,estudante,_parse_date,Write a docstring,3
+13,estudante,string_from_vector_bool,Write a a a a docstring,6
+13,estudante,_parse_date,Write a docstring,3
+4,estudante,string_from_vector_bool,Write a a a a docstring,6
+4,estudante,_parse_date,Write a docstring,3
+40,profissional,string_from_vector_bool,Write a a a a docstring,6
+40,profissional,_parse_date,Write a docstring,3
+39,profissional,string_from_vector_bool,Write a a a a docstring,6
+39,profissional,_parse_date,Write a docstring,3
+11,estudante,string_from_vector_bool,Write a a a a docstring,6
+11,estudante,_parse_date,Write a docstring,3
+25,estudante,string_from_vector_bool,Write a a a a docstring,6
+25,estudante,_parse_date,Write a docstring,3
+36,profissional,string_from_vector_bool,Write a a a a docstring,6
+36,profissional,_parse_date,Write a docstring,3
+1,estudante,string_from_vector_bool,Write a a a a docstring,6
+1,estudante,_parse_date,Write a docstring,3
+44,profissional,string_from_vector_bool,Write a a a a docstring,6
+44,profissional,_parse_date,Write a docstring,3
+19,estudante,string_from_vector_bool,Write a a a a docstring,6
+19,estudante,_parse_date,Write a docstring,3
+34,profissional,string_from_vector_bool,Write a a a a docstring,6
+34,profissional,_parse_date,Write a docstring,3
+49,profissional,string_from_vector_bool,Write a a a a docstring,6
+49,profissional,_parse_date,Write a docstring,3
+42,profissional,string_from_vector_bool,Write a a a a docstring,6
+42,profissional,_parse_date,Write a docstring,3

@@ -1,0 +1,54 @@
+For the following prompt, take into account these three input/output pairs of functions and corresponding appropriate comments:
+
+Function 1:
+def elapsed_tid(cls, reference, new):
+        time_difference = new.toTimestamp() - reference.toTimestamp()
+        return np.int64(time_difference * 1.0e6 // cls._period)
+Comment 1:
+"""
+        Calculate the elapsed trainId between reference and newest timestamp
+
+        :param reference: the reference timestamp
+        :param new: the new timestamp
+
+        :type reference: Timestamp
+        :type new: Timestamp
+
+        :returns: elapsed trainId's between reference and new timestamp
+"""
+Function 2:
+def get_array_data(data, path=None, squeeze=True):
+    text = "Expected a Hash, but got type %s instead!" % type(data)
+    assert isinstance(data, Hash), text
+    array = _build_ndarray(data, path=path, squeeze=squeeze)
+    return array
+Comment 2:
+"""
+    Method to extract an ``ndarray`` from a raw Hash
+
+    :param data: A hash containing the data hash
+    :param path: The path of the NDArray. If `None` (default) the input Hash is taken.
+    :param squeeze: If the array should be squeezed if the latest dimension is 1. Default is `True`.
+
+    :returns: A numpy array containing the extracted data
+"""
+Function 3:
+async def getSchema(device, onlyCurrentState=False):
+    if isinstance(device, ProxyBase):
+        if not onlyCurrentState:
+            return Schema(name=device.classId, hash=device._schema_hash)
+        else:
+            device = device._deviceId
+
+    schema, _ = await get_instance().call(device, "slotGetSchema",
+                                          onlyCurrentState)
+    return schema
+Comment 3:
+"""
+    Get a schema from a target device
+
+    :param device: deviceId or proxy
+    :param onlyCurrentState: Boolean for the state dependent schema. The default is `False`.
+
+    :returns: Full Schema object
+"""`

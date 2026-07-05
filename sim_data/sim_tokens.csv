@@ -1,0 +1,9 @@
+grupo,funcao,tokens_entrada,tokens_saida,custo_usd
+aberto,(experiencia),1950,550,0.0
+aberto,_parse_date,10925,1350,0.0
+aberto,string_from_vector_bool,6275,1375,0.0
+pronto,(experiencia),1950,550,0.0
+pronto,_parse_date,10201,1478,0.0
+pronto,string_from_vector_bool,6979,1478,0.0
+aberto,TOTAL,19150,3275,0.0
+pronto,TOTAL,19130,3506,0.0
